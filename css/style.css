@@ -10,3 +10,13 @@ h3{
     text-transform: uppercase;
     color: rgb(68, 24, 110);
 }
+
+label{
+    display: block;
+    padding: 5px 0px;
+}
+
+input{
+    display: block;
+    margin: 10px 0px;
+}
